@@ -1,0 +1,2 @@
+% Transitive relation rules
+leq(X, Y), leq(Y, Z) ==> leq(X, Z).
